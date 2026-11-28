@@ -4,3 +4,4 @@ print("Monday: You add authemtication
       Wednesday: You modify the database
       Thursday: Your application breaks")
 print("Closed")
+print("this is a new lines")
